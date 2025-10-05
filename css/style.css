@@ -1,0 +1,100 @@
+/* Stylesheet / CSS */
+
+/* CSS Reset - Do not edit this line */ 
+
+/* General Styles
+----------------------------------------------------------------------------------------------------*/
+html {
+	min-height: 100%;
+}
+body:after {
+	content:"";
+	position: fixed;
+	top:0;bottom:0;left:0;right:0;
+	background:rgba(0,0,0,0.5);
+	pointer-events: none;
+}
+body {
+	height: 100%;
+	position: relative;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #888;
+	font-size: 13px;
+	line-height: 20px;
+	min-width: 998px;
+	border-top:3px solid #919191;
+	background:url(../images/wise.jpg) repeat;
+}
+#main-wrapper {
+	background-color:#000;
+	opacity:0.8;
+	margin:100px auto;
+}
+#wrapper {
+	width: 350px;
+	background:url(../images/money.jpg) repeat-y;
+	margin:50px 0px 50px 20px;
+	border-radius:10px;
+}
+
+#wrappermiddle {
+	height:240px;
+	margin:0px auto;
+}
+
+
+
+#wrapper h2 {
+	font-size:20px;
+	font-weight:bold;
+	font-family:Myriad Pro;
+	text-transform:uppercase;
+	text-shadow: #000 2px 2px 2px;
+	color:#fff;
+}
+#page-title {
+	font-size:45px;
+	color:#fff;
+	font-weight:bold;
+	margin:40px 0px 0px 50px;
+	font-family:"Arial Black", Gadget, sans-serif;
+}
+#username {
+	margin:0px auto;
+	width:300;
+	height:50px;
+}
+input:hover {
+	margin:0px auto;
+	width:300;
+	height:50px;
+	background-color:#FFC;
+	color:#000;
+}
+#password {
+	width:300;
+	height:50px;
+	margin:0px auto;
+}
+#submitBtn{
+	margin:10px auto;
+	width:300;
+	height:50px;
+}
+.notice-danger {
+	background-color:#900;
+	color:#FFF;
+	padding:12px;
+	font-weight:bold;
+	margin-bottom:10px;
+	border-radius:5px;
+}
+.notice-success {
+	background-color:#390;
+	color:#FFF;
+	padding:12px;
+	font-weight:bold;
+	margin-bottom:10px;
+	border-radius:5px;
+}
+

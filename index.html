@@ -1,0 +1,90 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+
+	<!-- General meta information -->
+	<title>Welcome to AMS</title>
+	<meta name="keywords" content="" />
+	<meta name="description" content="" />
+	<meta name="robots" content="index, follow" />
+	<meta charset="utf-8" />
+	<!-- // General meta information -->
+	
+	
+	
+
+	<!-- Load stylesheets -->
+	<link type="text/css" rel="stylesheet" href="css/style.css" media="screen" />
+    <link type="text/css" rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link type="text/css" rel="stylesheet" href="assets/css/font-awesome.min.css" />
+	<!-- // Load stylesheets -->
+	
+<script>
+
+
+	$(document).ready(function(){
+ 
+	$("#submit1").hover(
+	function() {
+	$(this).animate({"opacity": "0"}, "slow");
+	},
+	function() {
+	$(this).animate({"opacity": "1"}, "slow");
+	});
+ 	});
+
+
+</script>
+	
+</head>
+<body>
+	<div class="row">
+    	<div class="col-sm-4 col-xs-4 col-md-4 col-lg-4"></div>
+        	<form>
+                <div id="wrapper" class="col-sm-4 col-xs-4 col-md-4 col-lg-4">
+                    <h2><i class="fa fa-lock"></i>&nbsp;&nbsp;LOGIN</h2>
+                    <hr />
+                    <div id="msg"></div>
+                    <div id="wrappermiddle">
+                        <div id="username_input">
+            
+                            <div id="username_inputleft"></div>
+            
+                            <div id="username_inputmiddle">
+                            
+                                <input type="text" name="link" id="url" value="E-mail Address" onclick="this.value = ''">
+                                <img id="url_user" src="./images/mailicon.png" alt="">
+                            </div>
+            
+                            <div id="username_inputright"></div>
+            
+                        </div>
+            
+                        <div id="password_input">
+            
+                            <div id="password_inputleft"></div>
+            
+                            <div id="password_inputmiddle">
+                                <input type="password" name="link" id="url" value="Password" onclick="this.value = ''">
+                                <img id="url_password" src="./images/passicon.png" alt="">
+                            </div>
+            
+                            <div id="password_inputright"></div>
+            
+                        </div>
+            
+                        <div id="submitBtn">
+                            <button type="button" class="btn btn-lg btn-success" style="width:300px;" id="submit1"><i class="fa fa-sign-in"></i>&nbsp;&nbsp;Sign In</button>
+                        </div>
+                    </div>
+                </div>
+          </form>
+        <div class="col-sm-4 col-xs-4 col-md-4 col-lg-4"></div>
+        </div>
+</body>
+<!-- Load Javascript -->
+	<script type="text/javascript" src="./js/jquery.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+	<!-- // Load Javascipt -->
+</html>
